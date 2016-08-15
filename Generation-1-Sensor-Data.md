@@ -7,8 +7,8 @@ The raw data from each sensor will be solidified soon, but the algorithms and at
 
 ## Event Times:
 	Raw Data:
-		- Time Start (Epoch time?) ( or possibly: year, month, day, hour, minute, seconds), 
-		- Total Time (seconds?)
+		- Time Start (Epoch time)
+		- Total Time (seconds)
 
 	Attributes Calculated (and Saved) by Server:
 		- Number of bathroom visits per day
