@@ -36,15 +36,6 @@ The raw data from each sensor will be solidified soon, but the algorithms and at
 		- PTT (Point, trend)
 		- Blood Pressure (Single point, trend)
 
-## **Volume Measurement:**
-	Raw Data: 
-		- 2 columns of data (time, measurement, 20 Hz)
-
-	Attributes Calculated (and Saved) by Server
-		- (total volume)
-		- (rate)
-		- Liquid vs solid (?)
-	
 ## **Spectrometer:**
 	Raw Data: 
 		- Spectrum (at least 2, possibly more)
@@ -79,6 +70,15 @@ The raw data from each sensor will be solidified soon, but the algorithms and at
 
 	What to show user:
 		-TBW
+
+## **Volume Measurement:**
+	Raw Data: 
+		- 2 columns of data (time, measurement, 20 Hz)
+
+	Attributes Calculated (and Saved) by Server
+		- (total volume)
+		- (rate)
+		- Liquid vs solid (?)
 
 ## **Body Temperature** (Possibly not on Gen 1): 
 	Raw Data: 
