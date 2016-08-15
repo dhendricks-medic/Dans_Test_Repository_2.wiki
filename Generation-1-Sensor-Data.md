@@ -86,7 +86,7 @@ Note, While every attempt has been made to ensure that this information is accur
 		- (rate)
 		- Liquid vs solid (?)
 
-## Gas Sensor Measurement:
+## Gas Sensor Measurement (VOC):
 	Raw Data: 
 		- 2 columns of time data (time, resistance)
 
