@@ -38,7 +38,8 @@ The raw data from each sensor will be solidified soon, but the algorithms run, a
 		- Blood Pressure (Single point, trend)
 
 ## **Volume Measurement:**
-	Raw Data: 2 columns of data (time, measurement, 20 Hz)
+	Raw Data: 
+		- 2 columns of data (time, measurement, 20 Hz)
 
 	Attributes Calculated (and Saved) by Server
 		- (total volume)
@@ -46,7 +47,8 @@ The raw data from each sensor will be solidified soon, but the algorithms run, a
 		- Liquid vs solid (?)
 	
 ## **Body Temperature** (Possibly not on Gen 1): 
-	Raw Data: Single data entry
+	Raw Data: 
+		- Time Data 
 
 	Attributes Calculated (and Saved) by Server
 		- Cycles (female?)
@@ -70,7 +72,8 @@ The raw data from each sensor will be solidified soon, but the algorithms run, a
 		- total weight (single point, trend)
 
 ## **Spectrometer:**
-	Raw Data: Spectrum (at least 2, possibly more)
+	Raw Data: 
+		- Spectrum (at least 2, possibly more)
 
 	Attributes Calculated (and Saved) by Server
 		- 6+ different analytes (single values)
@@ -79,7 +82,8 @@ The raw data from each sensor will be solidified soon, but the algorithms run, a
 		- trend of several of the analytes
 
 ## **Refractometer:**
-	Raw Data: Index of refraction (Single value)
+	Raw Data: 
+		- Index of refraction (Single value)
 
 ## **EKG:** (From 
 	Raw Data: Time series of data (2 Cols)
@@ -89,7 +93,8 @@ The raw data from each sensor will be solidified soon, but the algorithms run, a
 		-Heart Rate Variance: (single data entry)
 
 ## **Bio z:**
-	Raw Data: Time data
+	Raw Data: 
+		- 2 columns time data (1 kHz)
 
 	Attributes Calculated (and Saved) by Server
 		-Total Body Water (needs other info as well): 
