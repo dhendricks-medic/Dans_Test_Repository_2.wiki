@@ -1,11 +1,11 @@
 Note, While every attempt has been made to ensure that this information is accurate, much of it is still transient.  
 The raw data from each sensor will be solidified soon, but the algorithms and attributes calculated and saved by the server will continually change throughout the project as we find new metrics which we need to track.
 
-## **User ID:** 	
+## User ID:	
 	Raw Data: 
 		- Single data entry (known or marked as "user unknown")
 
-## **Event Times:**
+## Event Times:
 	Raw Data:
 		- Time Start (Epoch time?) ( or possibly: year, month, day, hour, minute, seconds), 
 		- Total Time (seconds?)
@@ -13,7 +13,7 @@ The raw data from each sensor will be solidified soon, but the algorithms and at
 	Attributes Calculated (and Saved) by Server:
 		- Number of bathroom visits per day
 
-## **Seat Sensor Data (PPG and Ballistocardiogram):**
+## Seat Sensor Data (PPG and Ballistocardiogram):
 	Raw Data Time: 
 		- Single column of time data, (2 kHz) (Possibility of storing a start time, and sample rate, if we can get a consistently consistent measurement time step.
 	Raw Data Ballistocardiogram (Fancy name for weight sensor in seat):	
@@ -37,7 +37,7 @@ The raw data from each sensor will be solidified soon, but the algorithms and at
 		- PTT (Point, trend)
 		- Blood Pressure (Single point, trend)
 
-## **Spectrometer:**
+## Spectrometer:
 	Raw Data: 
 		- Spectrum (at least 2, possibly more)
 			- 2 columns of data, each 175 samples long, for a total of 7 kb of data 
@@ -48,11 +48,11 @@ The raw data from each sensor will be solidified soon, but the algorithms and at
 	What to show user:
 		- trend of several of the analytes
 
-## **Refractometer:**
+## Refractometer:
 	Raw Data: 
 		- Index of refraction (Single value)
 
-## **Hand-held Unit (Remote):** 
+## Hand-held Unit (Remote): 
 	Raw Data: 
 		- EKG: Time series of data (2 Cols)
 
@@ -60,7 +60,7 @@ The raw data from each sensor will be solidified soon, but the algorithms and at
 		-Heart Rate Mean: (single data entry)
 		-Heart Rate Variance: (single data entry)
 
-## **Foot Scale (Bio z, weight):**
+## Foot Scale (Bio z, weight):
 	Raw Data: 
 		- Bio z: 2 columns time data (1 kHz sample rate) (possibly just a single number if we get heart beat elsewhere)
 		- Weight (time, measurement, same sample rate as ballisto)
@@ -73,7 +73,7 @@ The raw data from each sensor will be solidified soon, but the algorithms and at
 	What to show user:
 		-TBW
 
-## **Volume Measurement:**
+## **Volume Measurement:
 	Raw Data: 
 		- 2 columns of data (time, measurement, 20 Hz)
 
@@ -82,7 +82,7 @@ The raw data from each sensor will be solidified soon, but the algorithms and at
 		- (rate)
 		- Liquid vs solid (?)
 
-## **Body Temperature** (Possibly not on Gen 1): 
+## Body Temperature (Possibly not on Gen 1): 
 	Raw Data: 
 		- Time Data 
 
