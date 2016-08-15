@@ -59,8 +59,9 @@ The raw data from each sensor will be solidified soon, but the algorithms and at
 	Raw Data: 
 		- Index of refraction (Single value)
 
-## **EKG:** (From 
-	Raw Data: Time series of data (2 Cols)
+## **Hand-held Unit:** 
+	Raw Data: 
+		- EKG: Time series of data (2 Cols)
 
 	Attributes Calculated (and Saved) by Server
 		-Heart Rate Mean: (single data entry)
