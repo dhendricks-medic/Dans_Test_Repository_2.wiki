@@ -15,7 +15,7 @@ The raw data from each sensor will be solidified soon, but the algorithms and at
 ## **Seat Sensor Data (PPG and Ballistocardiogram):**
 	Raw Data Time: 
 		- Single column of time data, (2 kHz) (Possibility of storing a start time, and sample rate, if we can get a consistently consistent sample time step.
-	Raw Data Ballistocardiogram:	
+	Raw Data Ballistocardiogram (Fancy name for weight sensor in seat):	
 		- Single column data (2 kHz)
 	Raw Data PPG: 
 		- 4 columns of data (2 kHz)
@@ -57,20 +57,6 @@ The raw data from each sensor will be solidified soon, but the algorithms and at
 		- Body Temp (Trend )
 		- Cycles
 
-## **Weight Scale:**
-	Raw Data Weight Scale-Foot: 	
-		- 2 columns data (time, measurement)
-	Raw Data Weight Scale-Seat:
-		- 2 columns data (time, measurement)
-
-	Attributes Calculated (and Saved) by Server
-		- Total weight (Single entry)
-		- Delta weight during event (Single entry)
-		- Potential information on weight distribution (Find some metric to quantify things?)
-
-	What to show user:
-		- total weight (single point, trend)
-
 ## **Spectrometer:**
 	Raw Data: 
 		- Spectrum (at least 2, possibly more)
@@ -92,21 +78,23 @@ The raw data from each sensor will be solidified soon, but the algorithms and at
 		-Heart Rate Mean: (single data entry)
 		-Heart Rate Variance: (single data entry)
 
-## **Bio z:**
+## **Foot Scale (Bio z, weight):**
 	Raw Data: 
-		- 2 columns time data (1 kHz)
+		- Bio z: 2 columns time data (1 kHz) (possibly just a single number if we get heart beat elsewhere)
+		- Weight (time, measurement, at same sample rate as seat scale)
 
 	Attributes Calculated (and Saved) by Server
-		-Total Body Water (needs other info as well): 
 		- Heart Rate (ave, variance, irregularity)
 		- Diastolic Blood Pressure (?)
 		- Others
 
 	What to show user:
 		-TBW
-		- Heart rate will be taken with sevearl instruments, and best will be shown
+
 ## ** Attributes Calculated by Combining Sensors:**
+    - Heart Rate (Will be calculated by many sensors, and algorithm will predict which one is most accurate, and display that one to the user)
+    - Total weight (will need to combine foot scale with weight scale on seat (ballisto))
+    - Weight delta (will combine foot scale with seat scale)
+    - Weight distribution/patterns (Foot scale+seat scale, possibly used for identification)
+    - Total Body Water(TBW). combine Bio-Z with user data (height, weight, age)
 
-bob
-
->bobette
