@@ -15,7 +15,8 @@ The raw data from each sensor will be solidified soon, but the algorithms and at
 
 ## Seat Sensor Data (PPG and Ballistocardiogram):
 	Raw Data Time: 
-		- Single column of time data, (2 kHz) (Possibility of storing a start time, and sample rate, if we can get a consistently consistent measurement time step.
+		- Single column of time data, (2 kHz) 
+		- Possibility of storing a start time, and sample rate (to be determined).
 		- Size will be dependent upon length of user session
 	Raw Data Ballistocardiogram:
 		- Single column data (2 kHz sample rate, 24 bit ADC)
@@ -48,27 +49,27 @@ The raw data from each sensor will be solidified soon, but the algorithms and at
 		- Index of refraction (Single value)
 
 ## Hand-held Unit (Remote): 
-	Raw Data: 
-		- EKG: Time series of data (2 Cols)
-		- PPG: Time series of data (2 Cols)
+	Raw Data EKG: 
+		-Time series of data (2 Cols)
+	Raw Data PPG: 
+		-Time series of data (2 Cols)
 
 	Attributes Calculated (and Saved) by Server
 		-Heart Rate Mean: (single data entry)
 		-Heart Rate Variance: (single data entry)
 
 ## Foot Scale (Bio z, weight):
-	Raw Data Bio Z: (will be dependent upon length of user session)
+	Raw Data Bio Z:
 		- 2 columns time data (1 kHz sample rate) (possibly just a single number if we get heart beat elsewhere)
-	Raw Data Weight: (will be dependent upon length of user session)
+		- Will be dependent upon length of user session
+	Raw Data Weight:
 		- Weight (time, measurement, same sample rate as ballisto)
+		- Will be dependent upon length of user session
 
 	Attributes Calculated (and Saved) by Server
 		- Heart Rate (ave, variance, irregularity)
 		- Diastolic Blood Pressure (?)
 		- Others
-
-	What to show user:
-		-TBW
 
 ## Volume Measurement:
 	Raw Data: 
@@ -86,13 +87,10 @@ The raw data from each sensor will be solidified soon, but the algorithms and at
 	Attributes Calculated (and Saved) by Server
 		- Cycles (female?)
 
-	What to show to User:
-		- Body Temp (Trend )
-		- Cycles
 
 ## Attributes Calculated by Combining Sensors:
 
-    - Heart Rate (Will be calculated by many sensors, and algorithm will predict which one is most accurate, and display that one to the user)
+    - Heart Rate (Will be calculated by many sensors, and algorithm will predict which one is most accurate)
     - Total weight (will need to combine foot scale with weight scale on seat (ballisto))
     - Weight delta (will combine foot scale with seat scale)
     - Weight distribution/patterns (Foot scale+seat scale, possibly used for identification)
