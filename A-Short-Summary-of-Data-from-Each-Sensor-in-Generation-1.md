@@ -14,7 +14,7 @@ The raw data from each sensor will be solidified soon, but the algorithms and at
 
 ## **Seat Sensor Data (PPG and Ballistocardiogram):**
 	Raw Data Time: 
-		- Single column of time data, (2 kHz) (Possibility of storing a start time, and sample rate, if we can get a consistently consistent sample time step. ::
+		- Single column of time data, (2 kHz) (Possibility of storing a start time, and sample rate, if we can get a consistently consistent sample time step.
 	Raw Data Ballistocardiogram (Fancy name for weight sensor in seat):	
 		- Single column data (2 kHz)
 	Raw Data PPG: 
