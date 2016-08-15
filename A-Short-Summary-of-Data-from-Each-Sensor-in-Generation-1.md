@@ -1,5 +1,5 @@
 Note, While every attempt has been made to ensure that this information is accurate, much of it is still transient.  
-The raw data from each sensor will be solidified soon, but the algorithms run, and attributed calculated and saved by the server will continually change throughout the project as we find new metrics which we need to track.
+The raw data from each sensor will be solidified soon, but the algorithms and attributes calculated and saved by the server will continually change throughout the project as we find new metrics which we need to track.
 
 ## **User id:** 	
          Raw Data: 
@@ -105,3 +105,6 @@ The raw data from each sensor will be solidified soon, but the algorithms run, a
 	What to show user:
 		-TBW
 		- Heart rate will be taken with sevearl instruments, and best will be shown
+## ** Attributes Calculated by Combining Sensors:**
+bob
+'>'bobette
