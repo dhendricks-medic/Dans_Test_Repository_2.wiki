@@ -26,10 +26,9 @@ The raw data from each sensor will be solidified soon, but the algorithms and at
 		- irregularity score 
 		- Pulse Transit Time (Combine PPG and Ballistocadiogram)
 		- Blood Pressure 
-			- diastolic (maybe?)
 			- Systolic
-		- Minimum PTT uring urination
-		- Minimum PT during defacation
+		- Minimum PTT during urination
+		- Minimum PT during defecation
 		- Likely others to be added to this list
 
 	What to display to User: 
@@ -79,6 +78,7 @@ The raw data from each sensor will be solidified soon, but the algorithms and at
 
 	What to show user:
 		-TBW
+
 ## **Body Temperature** (Possibly not on Gen 1): 
 	Raw Data: 
 		- Time Data 
