@@ -13,7 +13,7 @@ Note, that this list is going to grow, and change often, so be prepared for modi
 	Probably won't display this to user
 
 
-Seat Sensor Data:
+**Seat Sensor Data:**
 	Time: 
 		- Single column of time data, (2 kHz)
 	Ballistocardiogram:	
@@ -36,7 +36,7 @@ Seat Sensor Data:
 		- PTT (Point, trend)
 		- Blood Pressure (Single point, trend)
 
-Volume Measurement:
+**Volume Measurement:**
 	Raw Data = 2 columns of data (time, measurement, 20 Hz)
 
 	Calculated Attribute to be saved:
@@ -47,7 +47,7 @@ Volume Measurement:
 	Probably wont display this to user
 
 
-Body Temperature (Possibly not on Gen 1): 
+**Body Temperature** (Possibly not on Gen 1): 
 	- Single data entry
 
 	Calculated Attribute to be saved
@@ -57,7 +57,7 @@ Body Temperature (Possibly not on Gen 1):
 		- Body Temp (Trend )
 		- Cycles
 
-Weight Scale:
+**Weight Scale:**
 	Weight Scale-Foot: 	
 		- 2 columns data (time, measurement)
 	Weight Scale-Seat:
@@ -71,7 +71,7 @@ Weight Scale:
 	What to show user:
 		- total weight (single point, trend)
 
-Spectrometer: 
+**Spectrometer:**
 	- spectrum (at least 1, possibly more)
 
 	Calculated attributes:
@@ -81,14 +81,14 @@ Spectrometer:
 		- trend of several of the analytes
 
 
-EKG: 		
+**EKG:**
 	- Time series of data (2 Cols)
 
 	Calcualted attributes:
 		-Heart Rate Mean: (single data entry)
 		-Heart Rate Variance: (single data entry)
 
-Bio z:		
+**Bio z:**
 	- Time data
 
 	Calcualted attributes:
