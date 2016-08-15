@@ -1,8 +1,8 @@
 Note, While every attempt has been made to ensure that this information is accurate, much of it is still transient.  
-The raw data will be solidified soon, but the algorithms run, and attributed calculated and saved by the server will continually change throughout the project as we find new metrics which we need to track.
+The raw data from each sensor will be solidified soon, but the algorithms run, and attributed calculated and saved by the server will continually change throughout the project as we find new metrics which we need to track.
 
 ## **User id:** 	
-         (if known)(single data entry)
+         Raw Data: (single data entry, (known or marked as unknown))
 
 ## **Event Times:**
 	Raw Data: Time Start, Total Time
@@ -12,7 +12,7 @@ The raw data will be solidified soon, but the algorithms run, and attributed cal
 
 ## **Seat Sensor Data (PPG and Ballistocardiogram):**
 	Raw Data Time: 
-		- Single column of time data, (2 kHz) (If we can get the sample rate perfectly consistent, then we may be able to forego this, and pass a sample rate and start time instead, but I've not seen this yet)
+		- Single column of time data, (2 kHz) (Possibility of storing a start time, and sample rate, if we can get a consistently consistent sample time step.
 	Raw Data Ballistocardiogram:	
 		- Single column data (2 kHz)
 	Raw Data PPG: 
