@@ -16,13 +16,13 @@ The raw data from each sensor will be solidified soon, but the algorithms and at
 ## Seat Sensor Data (PPG and Ballistocardiogram):
 	Raw Data Time: 
 		- Single column of time data, (2 kHz) (Possibility of storing a start time, and sample rate, if we can get a consistently consistent measurement time step.
-		- will be dependent upon length of user session
+		- Size will be dependent upon length of user session
 	Raw Data Ballistocardiogram:
 		- Single column data (2 kHz sample rate, 24 bit ADC)
-		- will be dependent upon length of user session
+		- Size will be dependent upon length of user session
 	Raw Data PPG:
 		- 4 columns of data (2 kHz sample rate, , 24 bit ADC)
-		- will be dependent upon length of user session
+		- Size will be dependent upon length of user session
 
 	Attributes Calculated (and Saved) by Server:
 		- Ave Heart Rate  ((PPG and Ballisto), Possible FFT, Peak detection, Statistics)
