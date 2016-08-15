@@ -93,7 +93,7 @@ The raw data from each sensor will be solidified soon, but the algorithms and at
 		- Body Temp (Trend )
 		- Cycles
 
-## ** Attributes Calculated by Combining Sensors:**
+## Attributes Calculated by Combining Sensors:
 
     - Heart Rate (Will be calculated by many sensors, and algorithm will predict which one is most accurate, and display that one to the user)
     - Total weight (will need to combine foot scale with weight scale on seat (ballisto))
