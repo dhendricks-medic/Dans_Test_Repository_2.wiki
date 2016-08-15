@@ -1,4 +1,4 @@
-This document is meant to describe what data will be taken by the toilet in an standard bathroom experience.
+This document summarizes what data will be passed to the database by the toilet in a standard bathroom experience.
 
 Note, While every attempt has been made to ensure that this information is accurate, much of it is still transient.  
 
