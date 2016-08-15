@@ -51,9 +51,9 @@ The raw data from each sensor will be solidified soon, but the algorithms and at
 
 ## Hand-held Unit (Remote): 
 	Raw Data EKG: 
-		-Time series of data (2 Cols)
+		-Time series of data (2 Cols) (sample rate ?, ADC ?)
 	Raw Data PPG: 
-		-Time series of data (2 Cols)
+		-Time series of data (2 Cols) (sample rate ?, ADC ?)
 
 	Attributes Calculated (and Saved) by Server
 		-Heart Rate Mean: (single data entry)
@@ -61,7 +61,8 @@ The raw data from each sensor will be solidified soon, but the algorithms and at
 
 ## Foot Scale (Bio z, weight):
 	Raw Data Bio Z:
-		- 2 columns time data (1 kHz sample rate) (possibly just a single number if we get heart beat elsewhere)
+		- 3 columns time data (time, complex impedance, 1 kHz sample rate) (ADC?)
+		- Possibly just a single number if we get heart beat elsewhere
 		- Will be dependent upon length of user session
 	Raw Data Weight:
 		- Weight (time, measurement, same sample rate as ballisto)
@@ -72,7 +73,9 @@ The raw data from each sensor will be solidified soon, but the algorithms and at
 		- Diastolic Blood Pressure (?)
 		- Others
 
-## Volume Measurement:
+## Volume Measurement: (Capacitive sensor)
+	Note, this sensor is still in transience. The information below is for the capacitive sensor, which may not be the final sensor.
+
 	Raw Data: 
 		- 2 columns of data (time, measurement, 20 Hz)
 
@@ -81,9 +84,16 @@ The raw data from each sensor will be solidified soon, but the algorithms and at
 		- (rate)
 		- Liquid vs solid (?)
 
+## Gas Sensor Measurement:
+	Raw Data: 
+		- 2 columns of time data (time, resistance)
+
+	Attributes Calculated (and Saved) by Server
+		- High VOC events
+
 ## Body Temperature (Possibly not on Gen 1): 
 	Raw Data: 
-		- Time Data 
+		- 2 columns of time data (time, voltage) (rate 10 Hz, ADC?)
 
 	Attributes Calculated (and Saved) by Server
 		- Cycles (female?)
@@ -96,6 +106,7 @@ The raw data from each sensor will be solidified soon, but the algorithms and at
     - Weight delta (will combine foot scale with seat scale)
     - Weight distribution/patterns (Foot scale+seat scale, possibly used for identification)
     - Total Body Water(TBW). combine Bio-Z with user data (height, weight, age)
+    - Bowel Movement, (time, mass) (combine VOC and weight scales)
 
 ## What to Show User:
 
