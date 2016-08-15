@@ -2,14 +2,14 @@ Note, While every attempt has been made to ensure that this information is accur
 The raw data from each sensor will be solidified soon, but the algorithms run, and attributed calculated and saved by the server will continually change throughout the project as we find new metrics which we need to track.
 
 ## **User id:** 	
-         **Raw Data:** 
+         Raw Data: 
 		- single data entry (known or marked as "user unknown")
 
 ## **Event Times:**
-	**Raw Data:**
+	Raw Data:
 		- Time Start, Total Time
 
-	**Attributes Calculated (and Saved) by Server:**
+	Attributes Calculated (and Saved) by Server:
 		- Number of bathroom visits per day
 
 ## **Seat Sensor Data (PPG and Ballistocardiogram):**
