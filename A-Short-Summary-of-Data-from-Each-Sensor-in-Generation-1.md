@@ -106,5 +106,7 @@ The raw data from each sensor will be solidified soon, but the algorithms and at
 		-TBW
 		- Heart rate will be taken with sevearl instruments, and best will be shown
 ## ** Attributes Calculated by Combining Sensors:**
+
 bob
+
 '>'bobette
