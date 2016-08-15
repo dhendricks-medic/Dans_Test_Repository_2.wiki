@@ -4,31 +4,29 @@ Note, that this list is going to grow, and change often, so be prepared for modi
          (if known)(single data entry)
 
 ## **Event Times:**
-	Time Start, Time Stop
+	Time Start, Total Time
 
-	Calculated atributes to be saved
-		-Total time length
+	Attributes Calculated (and Saved) by Server:
 		-Number of times per day
-
-	Won't display this to user
-
 
 ## **Seat Sensor Data (PPG and Ballistocardiogram):**
 	Time: 
-		- Single column of time data, (2 kHz)
+		- Single column of time data, (2 kHz) (If we can get the sample rate perfectly consistent, then we may be able to forego this, and pass a sample rate and start time instead, but I've not seen this yet)
 	Ballistocardiogram:	
 		- Single column data (2 kHz)
 	PPG: 
 		- 4 columns of data (2 kHz)
 
-	Calculated Attributes to be saved:
+	Attributes Calculated (and Saved) by Server:
 		- Ave Heart Rate  ((PPG and Ballisto), Possible FFT, Peak detection, Statistics)
 		- Std Deviation HR (Statistics)
 		- irregularity score 
 		- Pulse Transit Time (Combine PPG and Ballistocadiogram)
 		- Blood Pressure 
-			- diastolic
+			- diastolic (maybe?)
 			- Systolic
+		- Minimum PTT uring urination
+		- Minimum PT during defacation
 		- Likely others to be added to this list
 
 	What to display to User: 
@@ -39,18 +37,15 @@ Note, that this list is going to grow, and change often, so be prepared for modi
 ## **Volume Measurement:**
 	Raw Data = 2 columns of data (time, measurement, 20 Hz)
 
-	Calculated Attribute to be saved:
+	Attributes Calculated (and Saved) by Server
 		- (total volume)
 		- (rate)
 		- Liquid vs solid (?)
 	
-	Probably wont display this to user
-
-
 ## **Body Temperature** (Possibly not on Gen 1): 
 	- Single data entry
 
-	Calculated Attribute to be saved
+	Attributes Calculated (and Saved) by Server
 		- Cycles (female?)
 
 	What to show to User:
@@ -63,7 +58,7 @@ Note, that this list is going to grow, and change often, so be prepared for modi
 	Weight Scale-Seat:
 		- 2 columns data (time, measurement)
 
-	Calculated attributes:
+	Attributes Calculated (and Saved) by Server
 		- Total weight (Single entry)
 		- Delta weight during event (Single entry)
 		- Potential information on weight distribution (Find some metric to quantify things?)
@@ -74,7 +69,7 @@ Note, that this list is going to grow, and change often, so be prepared for modi
 ## **Spectrometer:**
 	- spectrum (at least 1, possibly more)
 
-	Calculated attributes:
+	Attributes Calculated (and Saved) by Server
 		- 6+ different analytes (single values)
 
 	What to show user:
@@ -84,16 +79,17 @@ Note, that this list is going to grow, and change often, so be prepared for modi
 ## **EKG:**
 	- Time series of data (2 Cols)
 
-	Calcualted attributes:
+	Attributes Calculated (and Saved) by Server
 		-Heart Rate Mean: (single data entry)
 		-Heart Rate Variance: (single data entry)
 
 ## **Bio z:**
 	- Time data
 
-	Calcualted attributes:
+	Attributes Calculated (and Saved) by Server
 		-Total Body Water (needs other info as well): 
 		- Heart Rate (ave, variance, irregularity)
+		- Diastolic Blood Pressure (?)
 		- Others
 
 	What to show user:
