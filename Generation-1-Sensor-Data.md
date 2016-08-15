@@ -77,7 +77,7 @@ The raw data from each sensor will be solidified soon, but the algorithms and at
 	Note, this sensor is still in transience. The information below is for the capacitive sensor, which may not be the final sensor.
 
 	Raw Data: 
-		- 2 columns of data (time, measurement, 20 Hz)
+		- 2 columns of data (time, measurement, 20 Hz, 16 bit ADC)
 
 	Attributes Calculated (and Saved) by Server
 		- (total volume)
