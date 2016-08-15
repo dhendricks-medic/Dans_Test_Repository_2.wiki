@@ -1,5 +1,7 @@
 This document summarizes what data will be passed to the database by the toilet in a standard bathroom experience. Additionally, some of the initial calculations run by the server are listed. This is a preliminary list, and the actual number of calculations run by the server will likely grow as we discover more metrics which are indicative of a users health state.
 
+As we get sensors up and running, a link will be provided with examples of each data set.
+
 Note, While every attempt has been made to ensure that this information is accurate, much of it is still transient.  
 
 ## User ID:	
