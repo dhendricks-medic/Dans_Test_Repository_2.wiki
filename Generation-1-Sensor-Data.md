@@ -7,19 +7,19 @@ The raw data from each sensor will be solidified soon, but the algorithms and at
 
 ## **Event Times:**
 	Raw Data:
-		- Time Start (year, month, day, minutes(from midnight)), 
-                - Total Time ( minutes)
+		- Time Start (Epoch time?) ( or possibly: year, month, day, hour, minute, seconds), 
+		- Total Time (seconds?)
 
 	Attributes Calculated (and Saved) by Server:
 		- Number of bathroom visits per day
 
 ## **Seat Sensor Data (PPG and Ballistocardiogram):**
 	Raw Data Time: 
-		- Single column of time data, (2 kHz) (Possibility of storing a start time, and sample rate, if we can get a consistently consistent sample time step.
+		- Single column of time data, (2 kHz) (Possibility of storing a start time, and sample rate, if we can get a consistently consistent measurement time step.
 	Raw Data Ballistocardiogram (Fancy name for weight sensor in seat):	
-		- Single column data (2 kHz)
+		- Single column data (2 kHz sample rate, 24 bit ADC)
 	Raw Data PPG: 
-		- 4 columns of data (2 kHz)
+		- 4 columns of data (2 kHz sample rate, , 24 bit ADC)
 
 	Attributes Calculated (and Saved) by Server:
 		- Ave Heart Rate  ((PPG and Ballisto), Possible FFT, Peak detection, Statistics)
@@ -40,6 +40,7 @@ The raw data from each sensor will be solidified soon, but the algorithms and at
 ## **Spectrometer:**
 	Raw Data: 
 		- Spectrum (at least 2, possibly more)
+			- 2 columns of data, each 175 samples long, for a total of 7 kb of data 
 
 	Attributes Calculated (and Saved) by Server
 		- 6+ different analytes (single values)
