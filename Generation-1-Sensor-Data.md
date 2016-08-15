@@ -52,7 +52,7 @@ The raw data from each sensor will be solidified soon, but the algorithms and at
 	Raw Data: 
 		- Index of refraction (Single value)
 
-## **Hand-held Unit:** 
+## **Hand-held Unit (Remote):** 
 	Raw Data: 
 		- EKG: Time series of data (2 Cols)
 
@@ -62,8 +62,8 @@ The raw data from each sensor will be solidified soon, but the algorithms and at
 
 ## **Foot Scale (Bio z, weight):**
 	Raw Data: 
-		- Bio z: 2 columns time data (1 kHz) (possibly just a single number if we get heart beat elsewhere)
-		- Weight (time, measurement, at same sample rate as seat scale)
+		- Bio z: 2 columns time data (1 kHz sample rate) (possibly just a single number if we get heart beat elsewhere)
+		- Weight (time, measurement, same sample rate as ballisto)
 
 	Attributes Calculated (and Saved) by Server
 		- Heart Rate (ave, variance, irregularity)
@@ -94,6 +94,7 @@ The raw data from each sensor will be solidified soon, but the algorithms and at
 		- Cycles
 
 ## ** Attributes Calculated by Combining Sensors:**
+
     - Heart Rate (Will be calculated by many sensors, and algorithm will predict which one is most accurate, and display that one to the user)
     - Total weight (will need to combine foot scale with weight scale on seat (ballisto))
     - Weight delta (will combine foot scale with seat scale)
