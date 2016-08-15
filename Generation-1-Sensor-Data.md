@@ -14,11 +14,11 @@ The raw data from each sensor will be solidified soon, but the algorithms and at
 		- Number of bathroom visits per day
 
 ## Seat Sensor Data (PPG and Ballistocardiogram):
-	Raw Data Time: 
+	Raw Data Time: (will be dependent upon length of user session)
 		- Single column of time data, (2 kHz) (Possibility of storing a start time, and sample rate, if we can get a consistently consistent measurement time step.
-	Raw Data Ballistocardiogram:	
+	Raw Data Ballistocardiogram: (will be dependent upon length of user session)
 		- Single column data (2 kHz sample rate, 24 bit ADC)
-	Raw Data PPG: 
+	Raw Data PPG: (will be dependent upon length of user session)
 		- 4 columns of data (2 kHz sample rate, , 24 bit ADC)
 
 	Attributes Calculated (and Saved) by Server:
@@ -54,8 +54,9 @@ The raw data from each sensor will be solidified soon, but the algorithms and at
 		-Heart Rate Variance: (single data entry)
 
 ## Foot Scale (Bio z, weight):
-	Raw Data: 
-		- Bio z: 2 columns time data (1 kHz sample rate) (possibly just a single number if we get heart beat elsewhere)
+	Raw Data Bio Z: (will be dependent upon length of user session)
+		- 2 columns time data (1 kHz sample rate) (possibly just a single number if we get heart beat elsewhere)
+	Raw Data Weight: (will be dependent upon length of user session)
 		- Weight (time, measurement, same sample rate as ballisto)
 
 	Attributes Calculated (and Saved) by Server
@@ -98,10 +99,10 @@ The raw data from each sensor will be solidified soon, but the algorithms and at
 
 Note: We will show the user enough data to get them interested in their own health, and encourage them to meet health goals, but we will not be showing the user any medical diagnostics. All medical diagnostics will need to go through a doctor, who will verify the data and diagnosis, decide what action to take and how to inform the user.
 
+- Weight (trend)
 - Heart Rate (trend)
 - PTT (trend)
 - Blood Pressure (trend)
 - Glucose (trend)
 - Maybe a few other analytes (urea, Creatinine)
-- Weight (trend)
 - Temperature cycle (female)
