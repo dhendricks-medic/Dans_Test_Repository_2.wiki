@@ -3,17 +3,17 @@ Note, that this list is going to grow, and change often, so be prepared for modi
 ## **User id:** 	
          (if known)(single data entry)
 
-## **Event Time:**
+## **Event Times:**
 	Time Start, Time Stop
 
 	Calculated atributes to be saved
 		-Total time length
 		-Number of times per day
 
-	Probably won't display this to user
+	Won't display this to user
 
 
-## **Seat Sensor Data:**
+## **Seat Sensor Data (PPG and Ballistocardiogram):**
 	Time: 
 		- Single column of time data, (2 kHz)
 	Ballistocardiogram:	
