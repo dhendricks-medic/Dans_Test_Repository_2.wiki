@@ -46,17 +46,6 @@ The raw data from each sensor will be solidified soon, but the algorithms and at
 		- (rate)
 		- Liquid vs solid (?)
 	
-## **Body Temperature** (Possibly not on Gen 1): 
-	Raw Data: 
-		- Time Data 
-
-	Attributes Calculated (and Saved) by Server
-		- Cycles (female?)
-
-	What to show to User:
-		- Body Temp (Trend )
-		- Cycles
-
 ## **Spectrometer:**
 	Raw Data: 
 		- Spectrum (at least 2, possibly more)
@@ -90,6 +79,16 @@ The raw data from each sensor will be solidified soon, but the algorithms and at
 
 	What to show user:
 		-TBW
+## **Body Temperature** (Possibly not on Gen 1): 
+	Raw Data: 
+		- Time Data 
+
+	Attributes Calculated (and Saved) by Server
+		- Cycles (female?)
+
+	What to show to User:
+		- Body Temp (Trend )
+		- Cycles
 
 ## ** Attributes Calculated by Combining Sensors:**
     - Heart Rate (Will be calculated by many sensors, and algorithm will predict which one is most accurate, and display that one to the user)
