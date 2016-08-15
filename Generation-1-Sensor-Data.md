@@ -47,6 +47,7 @@ The raw data from each sensor will be solidified soon, but the algorithms and at
 ## Hand-held Unit (Remote): 
 	Raw Data: 
 		- EKG: Time series of data (2 Cols)
+		- PPG: Time series of data (2 Cols)
 
 	Attributes Calculated (and Saved) by Server
 		-Heart Rate Mean: (single data entry)
