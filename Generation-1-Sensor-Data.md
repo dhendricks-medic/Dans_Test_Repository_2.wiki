@@ -32,11 +32,6 @@ The raw data from each sensor will be solidified soon, but the algorithms and at
 		- Minimum PT during defecation
 		- Likely others to be added to this list
 
-	What to display to User: 
-		- Ave Heart Rate (Single point, trend)
-		- PTT (Point, trend)
-		- Blood Pressure (Single point, trend)
-
 ## Spectrometer:
 	Raw Data: 
 		- Spectrum (at least 2, possibly more)
@@ -44,9 +39,6 @@ The raw data from each sensor will be solidified soon, but the algorithms and at
 
 	Attributes Calculated (and Saved) by Server
 		- 6+ different analytes (single values)
-
-	What to show user:
-		- trend of several of the analytes
 
 ## Refractometer:
 	Raw Data: 
@@ -73,7 +65,7 @@ The raw data from each sensor will be solidified soon, but the algorithms and at
 	What to show user:
 		-TBW
 
-## **Volume Measurement:
+## Volume Measurement:
 	Raw Data: 
 		- 2 columns of data (time, measurement, 20 Hz)
 
@@ -101,3 +93,14 @@ The raw data from each sensor will be solidified soon, but the algorithms and at
     - Weight distribution/patterns (Foot scale+seat scale, possibly used for identification)
     - Total Body Water(TBW). combine Bio-Z with user data (height, weight, age)
 
+## What to Show User:
+
+Note: We will show the user enough data to get them interested in their own health, and encourage them to meet health goals, but we will not be showing the user any medical diagnostics. All medical diagnostics will need to go through a doctor, who will verify the data and diagnosis, decide what action to take and how to inform the user.
+
+- Heart Rate (trend)
+- PTT (trend)
+- Blood Pressure (trend)
+- Glucose (trend)
+- Maybe a few other analytes (urea, Creatinine)
+- Weight (trend)
+- Temperature cycle (female)
