@@ -1,20 +1,21 @@
-Note, that this list is going to grow, and change often, so be prepared for modifications.
+Note, While every attempt has been made to ensure that this information is accurate, much of it is still transient.  
+The raw data will be solidified soon, but the algorithms run, and attributed calculated and saved by the server will continually change throughout the project as we find new metrics which we need to track.
 
 ## **User id:** 	
          (if known)(single data entry)
 
 ## **Event Times:**
-	Time Start, Total Time
+	Raw Data: Time Start, Total Time
 
 	Attributes Calculated (and Saved) by Server:
 		-Number of times per day
 
 ## **Seat Sensor Data (PPG and Ballistocardiogram):**
-	Time: 
+	Raw Data Time: 
 		- Single column of time data, (2 kHz) (If we can get the sample rate perfectly consistent, then we may be able to forego this, and pass a sample rate and start time instead, but I've not seen this yet)
-	Ballistocardiogram:	
+	Raw Data Ballistocardiogram:	
 		- Single column data (2 kHz)
-	PPG: 
+	Raw Data PPG: 
 		- 4 columns of data (2 kHz)
 
 	Attributes Calculated (and Saved) by Server:
@@ -35,7 +36,7 @@ Note, that this list is going to grow, and change often, so be prepared for modi
 		- Blood Pressure (Single point, trend)
 
 ## **Volume Measurement:**
-	Raw Data = 2 columns of data (time, measurement, 20 Hz)
+	Raw Data: 2 columns of data (time, measurement, 20 Hz)
 
 	Attributes Calculated (and Saved) by Server
 		- (total volume)
@@ -43,7 +44,7 @@ Note, that this list is going to grow, and change often, so be prepared for modi
 		- Liquid vs solid (?)
 	
 ## **Body Temperature** (Possibly not on Gen 1): 
-	- Single data entry
+	Raw Data: Single data entry
 
 	Attributes Calculated (and Saved) by Server
 		- Cycles (female?)
@@ -53,9 +54,9 @@ Note, that this list is going to grow, and change often, so be prepared for modi
 		- Cycles
 
 ## **Weight Scale:**
-	Weight Scale-Foot: 	
+	Raw Data Weight Scale-Foot: 	
 		- 2 columns data (time, measurement)
-	Weight Scale-Seat:
+	Raw Data Weight Scale-Seat:
 		- 2 columns data (time, measurement)
 
 	Attributes Calculated (and Saved) by Server
@@ -67,7 +68,7 @@ Note, that this list is going to grow, and change often, so be prepared for modi
 		- total weight (single point, trend)
 
 ## **Spectrometer:**
-	- spectrum (at least 1, possibly more)
+	Raw Data: Spectrum (at least 2, possibly more)
 
 	Attributes Calculated (and Saved) by Server
 		- 6+ different analytes (single values)
@@ -75,16 +76,18 @@ Note, that this list is going to grow, and change often, so be prepared for modi
 	What to show user:
 		- trend of several of the analytes
 
+## **Refractometer:**
+	Raw Data: Index of refraction (Single value)
 
-## **EKG:**
-	- Time series of data (2 Cols)
+## **EKG:** (From 
+	Raw Data: Time series of data (2 Cols)
 
 	Attributes Calculated (and Saved) by Server
 		-Heart Rate Mean: (single data entry)
 		-Heart Rate Variance: (single data entry)
 
 ## **Bio z:**
-	- Time data
+	Raw Data: Time data
 
 	Attributes Calculated (and Saved) by Server
 		-Total Body Water (needs other info as well): 
