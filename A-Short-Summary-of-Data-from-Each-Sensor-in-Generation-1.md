@@ -3,7 +3,7 @@ The raw data from each sensor will be solidified soon, but the algorithms and at
 
 ## **User ID:** 	
 	Raw Data: 
-		- single data entry (known or marked as "user unknown")
+		- Single data entry (known or marked as "user unknown")
 
 ## **Event Times:**
 	Raw Data:
