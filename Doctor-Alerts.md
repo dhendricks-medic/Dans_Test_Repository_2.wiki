@@ -18,7 +18,7 @@ Eventually I hope to include code snipits which implement each of the algorithms
 
 - Irregular Heart Beat. Triggers the first time a patient's heart rate is determined to be irregular. 
 
-### Weight  
+### Weight / Body Fat
 - Thresholding (see other thresholds).
 
 - Rapid Weight Change
