@@ -7,7 +7,7 @@ Note, this list is just the musings of Dan Hendricks. Before we code these up, w
 Eventually I hope to include code snipits which implement each of the algorithms. 
 
 ### Blood Pressure Alerts.
-- High Blood Pressure Threshold. This triggers if the average blood pressure over the course of a week (?) measures above a preset threshold, and the standard deviation of those measurements is within reasonable bounds (This is needed to prevent a single really bad measurement from skewing the data). After the first time, a doctor is notified every 6 months if the blood pressure continues to stay above the threshold. Possibility of having the doctor set the threshold for each patient. There will probably be several thresholds, each with a separate level of severity. Thresholds could be dependent upon individual needs, or by age, height, weight.... etc. These thresholds will likely be chosen by machine learning once we have enough data at Medic.
+- Blood Pressure Thresholds. This triggers if the average blood pressure over the course of a week (?) measures above (or below) a preset threshold, and the standard deviation of those measurements is within reasonable bounds (This is needed to prevent a single really bad measurement from skewing the data). After the first time, a doctor is notified every 6 months if the blood pressure continues to stay above the threshold. Possibility of having the doctor set the threshold for each patient. There will probably be several thresholds, each with a separate level of severity. Thresholds could be dependent upon individual needs, or by age, height, weight.... etc. These thresholds will likely be chosen by machine learning once we have enough data at Medic.
 
 - Rapid Changes of Blood Pressure. This triggers if the rate of change in blood pressure exceeds a certain threshold (possibly determined by the absolute value of the time derivative, averaged over several days/weeks?). 
 
@@ -25,7 +25,7 @@ Eventually I hope to include code snipits which implement each of the algorithms
 
 ### Glucose
 
-- Thresholding
+- Thresholding (High, Low, average, standard deviation etc.)
 
 - rapid changes
 
